@@ -1,0 +1,17 @@
+Port Scan Report for 10.90.13.231
+Scan Time: 2026-05-12 11:17:51.335176
+--------------------------------------------------
+Port 21: CLOSED
+Port 22: CLOSED
+Port 23: CLOSED
+Port 25: CLOSED
+Port 53: CLOSED
+Port 80: CLOSED
+Port 110: CLOSED
+Port 139: CLOSED
+Port 143: CLOSED
+Port 443: CLOSED
+Port 445: CLOSED
+Port 3389: CLOSED
+--------------------------------------------------
+Scan completed.
